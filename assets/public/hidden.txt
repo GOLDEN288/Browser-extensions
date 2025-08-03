@@ -1,0 +1,59 @@
+<nav class="nav mt-9 flex items-center justify-between gap-4 :flex-row">
+        <div class="header">
+          <h1
+            class="text-2xl font-bold leading-[1.2] text-[hsl(226,25%,17%)] dark:text-[hsl(200,620%,99%)]"
+          >
+            Extensions List
+          </h1>
+        </div>
+        <div class="filter-extensions flex gap-2 font-normal">
+          <button
+            id="all"
+            class="flex cursor-pointer items-center justify-center rounded-full border-2 border-[#d1d5db] bg-[#f9fafb] px-3 py-1 text-xs font-medium text-[#1f2937] transition-colors duration-150 ease-in-out hover:border-transparent hover:bg-[#dc2626] hover:text-[#f3f4f6] focus:outline-none focus:ring-1 focus:ring-[#dc2626] focus:ring-offset-2 focus:ring-offset-[#f9fafb] active:border-transparent active:bg-[#b91c1c] active:text-[#f3f4f6] dark:border-[#475569] dark:bg-[#1e293b] dark:text-[#e2e8f0] dark:hover:border-transparent dark:hover:bg-[#ef4444] dark:hover:text-[#1e293b] dark:focus:ring-[#ef4444] dark:focus:ring-offset-2 dark:focus:ring-offset-[#1e293b] dark:active:border-transparent dark:active:bg-[#b91c1c] dark:active:text-[#f3f4f6]"
+          >
+            All
+          </button>
+          <button
+            id="active"
+            class="flex cursor-pointer items-center justify-center rounded-full border-2 border-[#d1d5db] bg-[#f9fafb] px-3 py-1 text-xs font-medium text-[#1f2937] transition-colors duration-150 ease-in-out hover:border-transparent hover:bg-[#dc2626] hover:text-[#f3f4f6] focus:outline-none focus:ring-1 focus:ring-[#dc2626] focus:ring-offset-2 focus:ring-offset-[#f9fafb] active:border-transparent active:bg-[#b91c1c] active:text-[#f3f4f6] dark:border-[#475569] dark:bg-[#1e293b] dark:text-[#e2e8f0] dark:hover:border-transparent dark:hover:bg-[#ef4444] dark:hover:text-[#1e293b] dark:focus:ring-[#ef4444] dark:focus:ring-offset-2 dark:focus:ring-offset-[#1e293b] dark:active:border-transparent dark:active:bg-[#b91c1c] dark:active:text-[#f3f4f6]"
+          >
+            Active
+          </button>
+          <button
+            id="inactive"
+            class="flex cursor-pointer items-center justify-center rounded-full border-2 border-[#d1d5db] bg-[#f9fafb] px-3 py-1 text-xs font-medium text-[#1f2937] transition-colors duration-150 ease-in-out hover:border-transparent hover:bg-[#dc2626] hover:text-[#f3f4f6] focus:outline-none focus:ring-1 focus:ring-[#dc2626] focus:ring-offset-2 focus:ring-offset-[#f9fafb] active:border-transparent active:bg-[#b91c1c] active:text-[#f3f4f6] dark:border-[#475569] dark:bg-[#1e293b] dark:text-[#e2e8f0] dark:hover:border-transparent dark:hover:bg-[#ef4444] dark:hover:text-[#1e293b] dark:focus:ring-[#ef4444] dark:focus:ring-offset-2 dark:focus:ring-offset-[#1e293b] dark:active:border-transparent dark:active:bg-[#b91c1c] dark:active:text-[#f3f4f6]"
+          >
+            Inactive
+          </button>
+        </div>
+      </nav>
+    </div>
+    <script>
+      const toggleIcon = document.getElementById("toggle-darkmode");
+
+      toggleIcon.addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+
+        // Get the <img> inside the button
+        const iconImage = toggleIcon.querySelector("img");
+
+        // Switch icon
+        if (document.documentElement.classList.contains("dark")) {
+          iconImage.src = "/assets/images/icon-sun.svg";
+          iconImage.alt = "sun icon";
+        } else {
+          iconImage.src = "/assets/images/icon-moon.svg";
+          iconImage.alt = "moon icon";
+          2;
+        }
+      });
+    </script>
+
+    <!-- <main class="extensions-list"></main> -->
+
+    <!-- <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Satoshi Nakamoto</a>.
+    </footer>
+    <script src="app.js"></script> -->
